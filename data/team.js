@@ -10,18 +10,18 @@ export const SLIDES = [
 ];
 export const FLEET_SPECS = ['[INSERT_SPEC_1]','[INSERT_SPEC_2]'];
 export const SAMVITYA_ENDORSEMENTS = [
-  { name:'Brig. Sushil Bhasin', title:'[INSERT_DESIGNATION]', quote:'[INSERT_VERIFIED_QUOTE]' },
-  { name:'Mr P K Jha', title:'[INSERT_DESIGNATION]', quote:'[INSERT_VERIFIED_QUOTE]' },
+  { name:'Brig. Sushil Bhasin and Dr. P.K Jha with Captain Manas', title:'[INSERT_DESIGNATION]', quote:'[INSERT_VERIFIED_QUOTE]' },
+  { name:'Enter name', title:'[INSERT_DESIGNATION]', quote:'[INSERT_VERIFIED_QUOTE]' },
 ];
 export const FILTERS = ['All Highlights','VIP Recognitions'];
 export const ACHIEVEMENTS = [
   { cat:'VIP Recognitions', date:'04/12/2026', title:'Chief guests at Samvitya, VIT Bhopal', text:'Our captain presented Team Vidrut to the honoured chief guests.', photos:['/assets/samvitya-guest-1.jpg','/assets/samvitya-guest-2.jpg'], endorsements:true },
 ];
 export const LEADERSHIP = [
-  { role:'Team Captain', name:'Manas Sahu', img:'/assets/captain.jpg' },
-  { role:'Vice Captain', name:'Ayush Agarwal', img:'/assets/vice-captain.jpg' },
-  { role:'Team Manager', name:'Anoushka Bakshi', img:'/assets/manager.jpg' },
-].map(p => ({ specialty:'Good Captain', breakthrough:'Quick Thinking', linkedin:'', ...p }));
+  { role:'Team Captain', name:'Manas Sahu', img:'/assets/captain.jpg', specialty:'[INSERT_CAPTAIN_SPECIALTY]', breakthrough:'[INSERT_CAPTAIN_BREAKTHROUGH]' },
+  { role:'Vice Captain', name:'Ayush Agarwal', img:'/assets/vice-captain.jpg', specialty:'[INSERT_VICE_CAPTAIN_SPECIALTY]', breakthrough:'[INSERT_VICE_CAPTAIN_BREAKTHROUGH]' },
+  { role:'Team Manager', name:'Anoushka Bakshi', img:'/assets/manager.jpg', specialty:'[INSERT_MANAGER_SPECIALTY]', breakthrough:'[INSERT_MANAGER_BREAKTHROUGH]' },
+].map(p => ({ specialty:'[Sample]}', breakthrough:'[INSERT_BREAKTHROUGH]', linkedin:'', ...p }));
 export const TEAM_ROSTER = {
   'CAD CAM CAE ':['[INSERT_MEMBERS]'], 'Electronics ':['[INSERT_MEMBERS]'],
   'Programing ':['[INSERT_MEMBERS]'], 'Aerodynamics':['[INSERT_MEMBERS]'],
